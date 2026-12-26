@@ -8,7 +8,7 @@
 body {
   background-color: #07080a;
   color: #e2e4e9;
-  height: 100vh;
+  height: 100dvh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -18,7 +18,7 @@ body {
 #game-container {
   width: 100%;
   max-width: 500px;
-  height: 100vh;
+  height: 100dvh;
   position: relative;
   overflow: hidden;
   background-color: #111318;
@@ -115,7 +115,9 @@ body {
   flex-direction: column;
   justify-content: flex-end;
   padding: 16px;
+  padding-bottom: 28px; /* biar lebih naik dan aman di layar HP */
 }
+
 
 #back-home-btn {
   position: absolute;
